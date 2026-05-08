@@ -1,0 +1,12 @@
+{
+    "_comment": "Full optimization stack including int8 quantization. Smallest code + data footprint.",
+    "opt_level": 3,
+    "fuse_ops": true,
+    "fuse_opt_level": 4,
+    "alter_layout": true,
+    "quantize": true,
+    "global_scale": 8.0,
+    "unroll_loops": true,
+    "max_unroll": 8,
+    "march": "armv7e-m"
+}

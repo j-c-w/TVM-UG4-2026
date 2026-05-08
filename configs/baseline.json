@@ -1,0 +1,9 @@
+{
+    "_comment": "Baseline: no optimizations. Use this as the control case to compare against.",
+    "opt_level": 0,
+    "fuse_ops": false,
+    "alter_layout": false,
+    "quantize": false,
+    "unroll_loops": false,
+    "march": "armv7e-m"
+}

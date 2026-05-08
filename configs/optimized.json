@@ -1,0 +1,11 @@
+{
+    "_comment": "Fused + layout-optimized float32 model. Good middle ground before quantization.",
+    "opt_level": 3,
+    "fuse_ops": true,
+    "fuse_opt_level": 2,
+    "alter_layout": true,
+    "quantize": false,
+    "unroll_loops": true,
+    "max_unroll": 16,
+    "march": "armv7e-m"
+}
